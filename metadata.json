@@ -1,0 +1,6 @@
+{
+  "name": "Portal Wisata Nusantara",
+  "description": "Web tema wisata interaktif dengan beranda, galeri foto destinasi, panduan perjalanan, dan tentang kami.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
